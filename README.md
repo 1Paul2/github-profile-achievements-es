@@ -13,6 +13,10 @@ Este repositorio intenta listarlos todos.
 
 **2024-02-06:** Los logros ya **no se obtienen** en las [Community Discussions de GitHub](https://github.com/orgs/community/discussions/) para combatir el spam; ver [el anuncio](https://github.com/orgs/community/discussions/106536). Solo cuentan las Discussions dentro de repositorios.
 
+**2026-09-11:** Los perfiles ahora muestran el **nivel más alto** que hayas alcanzado en los logros con niveles (antes podían seguir mostrando el primero). Ver [el anuncio en el Changelog](https://github.blog/changelog/2026-09-11-profiles-now-show-your-highest-achievement-badge-tier/).
+
+**2026:** GitHub reactivó por accidente durante un tiempo **Heart On Your Sleeve** y **Open Sourcerer**, pero siguen desactivados: hoy no hay forma de obtenerlos.
+
 ¿No te gustan los logros? [Aquí](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/showing-your-private-contributions-and-achievements-on-your-profile#changing-the-visibility-of-achievements) se explica cómo ocultarlos. [Enlace directo a la configuración](https://github.com/settings/profile#profile-settings-heading).
 
 ## Índice
@@ -205,7 +209,17 @@ Finishing Touch | [Muestra en vivo al 100 % de @dylanatsmith](https://github.com
 
 ## Destacados (Highlights)
 
-La sección de Destacados que aparece debajo de los logros, con sus badges, está [mejor documentada en la documentación oficial de GitHub](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#displaying-badges-on-your-profile).
+Debajo de los logros, GitHub muestra la sección de **Destacados**. No son logros, sino insignias que indican el estado de tu cuenta o tu participación en programas de GitHub:
+
+| Destacado | Cómo se obtiene |
+| --- | --- |
+PRO | Se muestra mientras la cuenta tenga el plan de pago GitHub Pro
+Developer Program Member | Ser miembro del GitHub Developer Program
+Security Bug Bounty Hunter | Haber enviado un reporte válido al programa de recompensas por bugs de seguridad de GitHub
+Security advisory credit | Aparecer en los créditos de un aviso de seguridad en la GitHub Advisory Database
+GitHub Campus Expert | Participar en el programa GitHub Campus Expert
+
+Los detalles están [mejor documentados en la documentación oficial de GitHub](https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#displaying-badges-on-your-profile).
 
 ## Versiones anteriores
 
